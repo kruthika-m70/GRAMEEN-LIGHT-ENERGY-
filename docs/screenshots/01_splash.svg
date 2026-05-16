@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#F7FBF5"/>
+  <circle cx="195" cy="320" r="56" fill="#2E7D32"/>
+  <circle cx="195" cy="300" r="24" fill="#F9A825"/>
+  <rect x="189" y="330" width="12" height="86" fill="#1B5E20"/>
+  <text x="195" y="470" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#2E7D32">Grameen-Light</text>
+  <text x="195" y="505" text-anchor="middle" font-family="Arial" font-size="16" fill="#435047">Splash placeholder</text>
+</svg>

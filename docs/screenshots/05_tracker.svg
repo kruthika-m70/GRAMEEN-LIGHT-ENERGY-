@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#F7FBF5"/>
+  <rect width="390" height="160" fill="#1565C0"/>
+  <text x="24" y="86" font-family="Arial" font-size="30" font-weight="700" fill="#FFFFFF">Complaint Tracker</text>
+  <rect x="24" y="210" width="342" height="118" rx="8" fill="#FFFFFF"/>
+  <rect x="260" y="232" width="78" height="28" rx="14" fill="#FFF1C2"/>
+  <rect x="24" y="350" width="342" height="118" rx="8" fill="#FFFFFF"/>
+  <rect x="260" y="372" width="78" height="28" rx="14" fill="#DDEBFF"/>
+  <rect x="24" y="490" width="342" height="118" rx="8" fill="#FFFFFF"/>
+  <rect x="260" y="512" width="78" height="28" rx="14" fill="#DDEFD9"/>
+</svg>

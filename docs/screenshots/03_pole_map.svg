@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#F7FBF5"/>
+  <rect width="390" height="160" fill="#1565C0"/>
+  <text x="24" y="86" font-family="Arial" font-size="30" font-weight="700" fill="#FFFFFF">Pole Map</text>
+  <g transform="translate(28 210)">
+    <rect width="334" height="420" rx="8" fill="#FFFFFF"/>
+    <g fill="#66BB6A">
+      <circle cx="45" cy="45" r="12"/><circle cx="125" cy="45" r="12"/><circle cx="205" cy="45" r="12"/><circle cx="285" cy="45" r="12"/>
+      <circle cx="45" cy="125" r="12"/><circle cx="125" cy="125" r="12"/><circle cx="205" cy="125" r="12"/><circle cx="285" cy="125" r="12"/>
+    </g>
+    <circle cx="45" cy="205" r="12" fill="#C62828"/>
+    <circle cx="125" cy="205" r="12" fill="#F9A825"/>
+    <circle cx="205" cy="205" r="12" fill="#66BB6A"/>
+    <circle cx="285" cy="205" r="12" fill="#6D6D6D"/>
+  </g>
+</svg>
